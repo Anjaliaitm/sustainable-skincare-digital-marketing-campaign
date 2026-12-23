@@ -20,8 +20,7 @@ A four-week, India-focused launch campaign designed to introduce a considered sk
 
 **Provisional campaign line:** “A little more mindful, every day.”
 
-The proposed launch invites adults interested in simple skincare routines to explore a fictional product concept and join an early-access list. Sustainability-related product features are assumptions for the classroom exercise—not verified claims. See the claims checklist in the project brief before using any such language publicly.
-
+The proposed launch invites adults interested in simple skincare routines to explore a fictional product concept and join an early-access list. 
 ## How to use
 
 1. Review the brief and strategy, then adapt the audience, budget, and channels to your assignment requirements.
