@@ -27,6 +27,4 @@ The proposed launch invites adults interested in simple skincare routines to exp
 2. Treat the copy and SVG as prototypes; replace them with approved, original assets and substantiated product information before publication.
 3. Use the project description in the Google Form and submit this repository URL: `https://github.com/Anjaliaitm/sustainable-skincare-digital-marketing-campaign`.
 
-## Important
 
-No ads have been created or launched in Google Ads, Meta, or any other platform. No real product, performance data, or customer list exists. The example targets are hypotheses for a student plan, not promises or historical results. Do not collect personal information without a clear purpose, consent, and an appropriate privacy notice.
