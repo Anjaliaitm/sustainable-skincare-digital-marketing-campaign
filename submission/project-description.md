@@ -1,4 +1,4 @@
-# Copy-ready Project Description
+# Project Description
 
 **Project title:** Verdant Glow — Digital Marketing Campaign Development
 
