@@ -10,8 +10,6 @@ All copy is a student-project mockup for a fictional brand. Product features, av
 
 **Description:** A classroom campaign prototype. No product is currently for sale.
 
-**CTA:** Learn More
-
 ## Instagram Story — early-access interest
 
 **Frame 1:** A little more mindful, every day.
